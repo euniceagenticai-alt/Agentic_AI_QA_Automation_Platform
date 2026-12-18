@@ -1,0 +1,14 @@
+flowchart TD
+    A["Software Requirement Input"] --> B["Agent 1: Requirement Analysis"]
+    B --> C["Agent 2: Test Case Generation"]
+    C --> D["Agent 3: QA Evaluation"]
+    D --> E["Agent 4: Test Case Optimization"]
+    E --> F["Agent 5: Browser Automation"]
+    F --> G{"Any test failures?"}
+    G -->|No| H["Workflow Complete"]
+    G -->|Yes| I["Agent 6: Failure Analysis"]
+    I --> J{"Failures identified?"}
+    J -->|No| H
+    J -->|Yes| K["Agent 7: Bug Report Generation"]
+    K --> L["Draft - Human Review Required"]
+    L --> H
