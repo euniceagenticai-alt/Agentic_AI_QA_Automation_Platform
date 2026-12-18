@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QA Demo Login</title>
+</head>
+<body>
+    <h1>Login</h1>
+
+    <form id="loginForm">
+        <label>Username</label>
+        <input
+            type="text"
+            id="username"
+            name="username"
+            required
+        >
+
+        <br><br>
+
+        <label>Password</label>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            required
+        >
+
+        <br><br>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script>
+        document.getElementById("loginForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const username =
+                document.getElementById("username").value;
+
+            const password =
+                document.getElementById("password").value;
+
+            if (
+                username === "qa_user" &&
+                password === "TestPass123!"
+            ) {
+                window.location.href = "dashboard.html";
+            } else {
+                document.getElementById("message").innerText =
+                    "Invalid username or password";
+            }
+        });
+    </script>
+</body>
+</html>

@@ -2,3 +2,15 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local runtime data
+client_memory.json
+*.log
+.DS_Store
+
+# Python environments
+.venv/
+venv/
